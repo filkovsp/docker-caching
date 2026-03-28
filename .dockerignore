@@ -1,0 +1,29 @@
+# node:
+**/node_modules/
+**/dist/
+npm-debug.log
+
+# python
+__pycache__
+*.py[cod]
+.Python
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+.tox
+.mypy_cache
+.pytest_cache
+.hypothesis
+
+*.log
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.git
+.coverage
+.coverage.*
+.env
+.aws
